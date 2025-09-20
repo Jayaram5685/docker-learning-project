@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Apache Server</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #ff5722;
+  }
+  .container {
+    text-align: center;
+    background: rgba(255,255,255,0.1);
+    padding: 50px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    animation: slideIn 1.5s ease-out;
+  }
+  h1 {
+    font-size: 3.5em;
+    margin-bottom: 15px;
+  }
+  p {
+    font-size: 1.2em;
+    margin-bottom: 25px;
+  }
+  a {
+    text-decoration: none;
+    color: white;
+    background: #ff5722;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+  }
+  a:hover {
+    background: #e64a19;
+    transform: scale(1.1);
+  }
+  @keyframes slideIn {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>🔥 Apache Server</h1>
+    <p>Running inside Docker container</p>
+    <a href="http://localhost:8081">Open Server</a>
+  </div>
+</body>
+</html>
